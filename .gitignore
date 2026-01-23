@@ -1,0 +1,4 @@
+*.out
+*.exe
+.CD_Store/
+.vscode/
